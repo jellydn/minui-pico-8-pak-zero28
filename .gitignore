@@ -9,3 +9,5 @@ res/fonts/*
 !bin/rg35xxplus/curl
 !bin/rg35xxplus/curl-config
 !bin/rg35xxplus/wget
+!bin/zero28
+!bin/zero28/*
